@@ -1,6 +1,6 @@
 # 3D-printed slim case for the Tang Nano 20K
 
-Version 1.0
+Version 1.1
 
 A small two-part case in the style of an Amiga for a Tang Nano 20K on its own, without a carrier
 board. About 59 x 37.4 x 13.6 mm.
@@ -43,7 +43,7 @@ board. About 59 x 37.4 x 13.6 mm.
 ## Credits
 
 The inside of this case (button pins, light guides and insert bosses) comes from the design
-"Case for Tang Nano 20K" and is used with permission. The outside is new.
+"Case for Tang Nano 20K". The outside is new.
 
 ## License
 
